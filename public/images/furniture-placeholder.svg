@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Grandsilya furniture image placeholder</title>
+  <defs>
+    <linearGradient id="room" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8e1d5"/>
+      <stop offset="1" stop-color="#c5b7a2"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#8f6749"/>
+      <stop offset="1" stop-color="#62452f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#room)"/>
+  <path d="M0 590h1200v210H0z" fill="#b9a990"/>
+  <path d="M130 105h940v485H130z" fill="#f3eee5" opacity=".58"/>
+  <path d="M170 150h360v300H170z" fill="#d5c6ad"/>
+  <path d="M190 170h320v260H190z" fill="#b7c0b3"/>
+  <path d="M695 438h335v38H695zM730 476h28v155h-28zM968 476h28v155h-28z" fill="url(#wood)"/>
+  <path d="M715 360q0-30 30-30h245q30 0 30 30v90H715z" fill="#aa7953"/>
+  <path d="M690 448q0-28 30-28h290q30 0 30 28v95H690z" fill="#d6c6ae"/>
+  <path d="M700 528h320v28H700zM720 555h22v76h-22zM978 555h22v76h-22z" fill="url(#wood)"/>
+  <text x="600" y="720" fill="#5b5146" font-family="Arial, sans-serif" font-size="24" letter-spacing="5" text-anchor="middle">GRANDSILYA · FURNITURE PHOTOGRAPHY COMING SOON</text>
+</svg>
